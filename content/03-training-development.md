@@ -58,6 +58,10 @@ ocn1 序盤文同評測都強調**狀態同疲勞**：
 
 *エントリーシート（登錄表）例子。來源：GAME Watch 評測（2004年7月2日）。畫面係評測用例子，唔代表某名必刷球員。*
 
+## 留學同營地（指向專章）
+
+把球員送去**留学（留學）**，同全隊去**キャンプ（營地）**，都係抬高能力或 仮限界（暫時上限）嘅途徑，但解鎖方法、效果同期限都唔同。留學地常見分成限界突破型、実能力型、平均型；部分赞助合約會開門。詳見 [贊助商、留學同突破界限](09-sponsors-study-abroad.md)，呢度唔重複未覆核嘅效果數值。
+
 ## 來源
 
 - SEGA VOICE 村山健司，2004年7月：https://www.sega.jp/fb/segavoice/040701/01.html
@@ -65,3 +69,4 @@ ocn1 序盤文同評測都強調**狀態同疲勞**：
 - ocn1 發售前 6/11、序盤經營：https://ocn1.net/saka/sakatuku04new611.htm 、https://ocn1.net/saka/saka04kowazajyoban.htm
 - psmk2 投稿攻略集：http://psmk2.net/ps2/soft_04/slg/sakatsuku4k.html
 - soccer.tobiiro.jp：http://soccer.tobiiro.jp/
+- 留學／贊助解鎖專章同完整網址：[贊助商、留學同突破界限](09-sponsors-study-abroad.md)

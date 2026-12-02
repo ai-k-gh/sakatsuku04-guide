@@ -92,9 +92,73 @@
 24. **hiscode 博客**有標「J.LEAGUE プロサッカークラブをつくろう! '04（PS2コード）」嘅目錄提及，但今次未能穩定打開完整碼表內文。  
     搜尋入口：http://hiscode.blog56.fc2.com/
 
+## 贊助、留學追加（2026年12月2日補）
+
+25. **ocn1「留学先追加条件」**  
+    https://ocn1.net/saka/saka04ryuugaku.htm
+
+26. **ocn1 同時發售攻略本比較**  
+    https://ocn1.net/saka/saka04book.htm
+
+27. **ikasumi 同時發售攻略本比較**（2004年6月24日）  
+    https://www.ikasumi.org/sakab_log/04/1/srydns.html
+
+28. **ikasumi 留学先追加條件資訊募集樹**（2004年6月24日開帖）  
+    https://www.ikasumi.org/sakab_log/04/1/zoleik.html
+
+29. **ikasumi おすすめ留学先樹 Ver.1.0**（2004年9月18日）  
+    https://www.ikasumi.org/sakab_log/04/12/dvuoju.html
+
+30. **ocn1 ポジション別おすすめ留学先**  
+    https://ocn1.net/saka/saka04ryuuosu.htm
+
+31. **Sheep「留学」效果一覽**  
+    https://www.sheepplus.com/sakatsuku04/training/
+
+32. **Sheep「留学とキャンプの追加条件」**  
+    https://www.sheepplus.com/sakatsuku04/training/addto.html
+
+33. **kp 網《'04》非洲／亞洲等追加條件**（2011年3月14日）  
+    http://blog.livedoor.jp/kp1blog/archives/51589741.html
+
+34. **atwiki サカつく04室・初級講座**  
+    https://w.atwiki.jp/gamebeat04/pages/18.html
+
+35. **通關紀錄中嘅贊助特典欄**（有野フーズ→ドルトムント、田中発動機→ポルト等）  
+    https://grs.futene.net/s4r11.html
+
+36. **「サカつく04緑本追補」研究頁**（後來分析；本站唔把其中百分比當成已覆核公式）  
+    https://sites.google.com/view/sakatsuku04/home/resarch
+
 ## 使用原則
 
 - 官方訪問、2004 年專業評測，優先於後來回憶文。
 - 同人站之間如果互相矛盾（尤其練習菜單），會並列寫出，唔會獨尊一套當官方公式。
 - 單一博客或後來（例如 2021 年）個人通關紀錄入面、未有 2004 年來源互相印證嘅數字，唔當確定事實。
 - 唔提供 ROM／ISO／盜版下載或破解檔。
+
+## 引用排版（網站要用）
+
+- 各攻略章**正文同插圖說明唔放外文網址**；只寫來源名稱（例如「GAME Watch 評測」「ocn1 序盤經營文」）。
+- 每章最底設一節「來源」，先集中放該頁用過嘅完整 URL。
+- 本檔（網站上嘅 sources.html）負責全站對照：邊段內容來自邊個站。
+- 圖片完整來源 URL 只放本檔或 [IMAGES.md](IMAGES.md)（圖片出處頁）；插圖說明只保留短註，例如「GAME Watch 評測截圖」。
+
+## 內容對照：邊章用咗邊啲站
+
+下面方便做成 sources.html 嘅對照表。同一站可以服務多章。
+
+| 章（建議網站檔名） | 主要寫咗咩 | 來源（用上面編號） |
+| --- | --- | --- |
+| 01 概論（01-overview.html） | 發售資料、今作系統、開局流程、遊戲定位 | 1–8、10（官方門戶、SEGA VOICE、GAME Watch、維基、RCGS、ocn1 6/11） |
+| 02 經營（02-management.html） | 準備金、主場、贊助違約、門票建議、設施、周邊庫存；並指向第 9 章 | 6、10、11 |
+| 03 育成訓練（03-training-development.html） | 風格傳授、連携難升、青年軍、疲勞、練習方針分歧；指向第 9 章 | 2、6、10、11、18、19 |
+| 04 轉會（04-transfers.html） | 開局一名外援、一月名單、新人探索、期限付移籍；同留学嘅分別 | 6、10、11、14、19 |
+| 05 陣式戰術（05-formation-tactics.html） | 風格、陣式連據、士氣、監督會面 | 2、5、6、7、11、13、15、17 |
+| 06 聯賽杯賽（06-league-cups.html） | 結束條件、盃賽名稱、門票玩家說法；盃賽解鎖留學嘅出入指向第 9 章 | 6、7、11、16、20、21 |
+| 07 陷阱（07-pitfalls.html） | 上述各章摘要 | 同 02–06 所用來源，唔另造新出處 |
+| 08 秘技金手指（08-cheats-secrets.html） | 遊戲內小技、PAR 碼（有風險說明） | 12、16、19–23 |
+| 09 贊助同留學（sponsors-study-abroad.html） | 贊助解鎖留学先／キャンプ地、三種留學型、用語對照、來源衝突 | 6、20、25–36、34（初級講座）、8 號門戶作索引 |
+
+圖片出處唔重複列喺呢度，見 [IMAGES.md](IMAGES.md)。第 9 章插圖沿用已下載嘅 `images/sponsor-contract.jpg`（GAME Watch 評測），今次未另下載新圖：官方或評測站未找到可用嘅留学介面截圖；ocn1／ikasumi 頁面裝飾圖唔採用。
+

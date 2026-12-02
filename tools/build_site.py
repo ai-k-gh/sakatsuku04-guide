@@ -28,6 +28,7 @@ LINK_MAP = {
     "06-league-cups.md": "league.html",
     "07-pitfalls.md": "pitfalls.html",
     "08-cheats-secrets.md": "cheats.html",
+    "09-sponsors-study-abroad.md": "sponsors-study-abroad.html",
     "SOURCES.md": "sources.html",
     "IMAGES.md": "credits.html",
     "README.md": "index.html",
@@ -57,6 +58,12 @@ PAGES = [
         "src": "03-training-development.md",
         "out": "training.html",
         "nav": "育成",
+        "group": "閱讀",
+    },
+    {
+        "src": "09-sponsors-study-abroad.md",
+        "out": "sponsors-study-abroad.html",
+        "nav": "贊助商同留學",
         "group": "閱讀",
     },
     {
@@ -253,6 +260,19 @@ def _is_caption(tag: Tag) -> bool:
 
 def inner_html(body: BeautifulSoup) -> str:
     return "".join(str(child) for child in body.contents).strip()
+
+
+def anchor_source_items(body: BeautifulSoup) -> None:
+    """Give each bibliography item a stable sources.html anchor."""
+    for ol in body.find_all("ol"):
+        if ol.find_parent(class_="page-toc"):
+            continue
+        try:
+            start = int(ol.get("start") or 1)
+        except ValueError:
+            start = 1
+        for offset, item in enumerate(ol.find_all("li", recursive=False)):
+            item["id"] = f"src-{start + offset}"
 
 
 def first_heading(body: BeautifulSoup) -> str:
@@ -476,10 +496,71 @@ def render_page(page: dict, index: int, article: str, title: str, description: s
 """
 
 
+RAW_URL = re.compile(r"https?://", re.I)
+IMAGE_URL = re.compile(r"https?://[^\s\"'<>]+\.(?:jpe?g|png|gif|webp)\b", re.I)
+
+
+def article_halves(html: str) -> tuple[str, str]:
+    """Split a chapter article at the final bottom source list."""
+    soup = BeautifulSoup(html, "html.parser")
+    article = soup.select_one("article.prose")
+    if article is None:
+        raise SystemExit("page is missing article.prose")
+    before: list[str] = []
+    after: list[str] = []
+    seen = False
+    for child in article.children:
+        if (
+            not seen
+            and isinstance(child, Tag)
+            and child.name in ("h2", "h3")
+            and child.get_text(" ", strip=True) == "來源"
+        ):
+            seen = True
+        (after if seen else before).append(str(child))
+    return "".join(before), "".join(after)
+
+
+def enforce_chapter_citations(html: str, out_name: str) -> None:
+    """Chapter bodies name sources only. Full URLs stay in the bottom list.
+
+    Image captions may keep a short credit. Raw http(s) text, and any link
+    that leaves the site, are rejected before the bottom「來源」heading.
+    A linked source name in that region must point at sources.html.
+    """
+    if out_name == "credits.html":
+        return
+    if IMAGE_URL.search(html):
+        raise SystemExit(f"image URL outside the credits page: {out_name}")
+    if out_name == "sources.html":
+        return
+    before, after = article_halves(html)
+    if RAW_URL.search(before):
+        raise SystemExit(f"{out_name} has a raw URL before the bottom source list")
+    before_soup = BeautifulSoup(before, "html.parser")
+    for anchor in before_soup.find_all("a"):
+        href = anchor.get("href", "")
+        if href.startswith(("http://", "https://", "//")):
+            raise SystemExit(f"{out_name} mid-page link leaves the site: {href}")
+    article = BeautifulSoup(html, "html.parser").select_one("article.prose")
+    if article is None:
+        raise SystemExit(f"{out_name} missing article")
+    for caption in article.find_all("figcaption"):
+        if RAW_URL.search(str(caption)):
+            raise SystemExit(f"{out_name} image caption contains a raw URL")
+    if after:
+        after_soup = BeautifulSoup(after, "html.parser")
+        later = after_soup.find_all(["h2", "h3"])
+        if len(later) > 1:
+            raise SystemExit(f"{out_name} has another heading after 來源")
+
+
 def main() -> None:
     for page_index, page in enumerate(PAGES):
         source = (CONTENT / page["src"]).read_text(encoding="utf-8")
         body = enhance(convert_markdown(source))
+        if page["out"] == "sources.html":
+            anchor_source_items(body)
         title = first_heading(body)
         description = plain_lead(body) or title
         extra = ""
@@ -488,6 +569,7 @@ def main() -> None:
         html = render_page(page, page_index, inner_html(body), title, description, extra)
         if re.search(r"<img[^>]+src=[\"']https?:", html):
             raise SystemExit(f"external image hotlink in {page['out']}")
+        enforce_chapter_citations(html, page["out"])
         (ROOT / page["out"]).write_text(html + "\n", encoding="utf-8")
         print(f"wrote {page['out']}")
 
