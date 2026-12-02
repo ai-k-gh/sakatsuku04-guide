@@ -56,6 +56,10 @@ ocn1 序盤文相反，鼓勵用：瞄準其他隊同一位置人多、出場少
 
 評測寫遊戲結束條件之一：可以出場嘅球員少於 **8 人**（要一併考慮外國籍名額）。賣人、解約之前要數清楚名單，以免連陣容都排唔出。
 
+## 留学（轉會留學）唔等於期限付移籍
+
+**期限付移籍**係你接收其他球會球員（通常約一年、無轉會費）。**留学**係你派出自己球員，去已解鎖嘅留学先歷練一段時間。兩者唔好撈亂。留學地點點解鎖、限界突破型同実能力型有咩分別，見 [贊助商、留學同突破界限](09-sponsors-study-abroad.md)。
+
 ## 來源
 
 - GAME Watch 評測，2004年7月2日：https://game.watch.impress.co.jp/docs/20040702/saka.htm
@@ -63,3 +67,4 @@ ocn1 序盤文相反，鼓勵用：瞄準其他隊同一位置人多、出場少
 - ocn1 序盤經營：https://ocn1.net/saka/saka04kowazajyoban.htm
 - ocn1 初期移籍名單：https://ocn1.net/saka/saka04iseki.htm
 - soccer.tobiiro.jp：http://soccer.tobiiro.jp/
+- 留學專章同完整網址：[贊助商、留學同突破界限](09-sponsors-study-abroad.md)

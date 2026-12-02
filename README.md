@@ -22,6 +22,7 @@ PlayStation 2、2004年6月24日發售嘅 SEGA《**Jリーグ プロサッカー
 | `overview.html` | `content/01-overview.md` |
 | `management.html` | `content/02-management.md` |
 | `training.html` | `content/03-training-development.md` |
+| `sponsors-study-abroad.html` | `content/09-sponsors-study-abroad.md` |
 | `transfers.html` | `content/04-transfers.md` |
 | `formations.html` | `content/05-formation-tactics.md` |
 | `league.html` | `content/06-league-cups.md` |
@@ -38,7 +39,7 @@ python3 tools/build_site.py
 python3 tests/check_site.py
 ```
 
-改遊戲資料請改 `content/`，然後再跑上面兩條指令。`tests/check_site.py` 會核對 31 張 JPEG、相對路徑圖片、秘技頁風險句，以及改造碼有冇被改動。
+改遊戲資料請改 `content/`，然後再跑上面兩條指令。`tests/check_site.py` 會核對 31 張 JPEG、相對路徑圖片、秘技頁風險句、改造碼有冇被改動、導覽入面嘅「贊助商同留學」，以及攻略章正文（文末「來源」清單之前）冇 raw http(s) 網址。協調筆記唔會放上公開網站。圖片檔案網址只留喺圖片出處頁。
 
 ## GitHub Pages
 

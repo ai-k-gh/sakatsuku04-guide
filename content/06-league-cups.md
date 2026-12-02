@@ -43,7 +43,7 @@ ocn1 序盤文：J2 賽季大約 3 月開始；開局 1 月先處理門票、轉
 
 多個粉絲站都寫過類似「國內盃決賽喺日本スタジアム打、容易滿座、門票開高可以一次過入大口票收入」。Sheep、ikidane、atwiki、tobiiro 都有呢類記述，數字唔完全相同（例如門票 12,000 日圓、決賽入場約 9 億，有文再加冠軍獎金 5 億、亞軍 3 億）。**呢啲金額未經官方手冊覆核**，只可以當「當時玩家之間流傳嘅做法」。詳情同風險見 [秘技章](08-cheats-secrets.md)。
 
-升級同盃賽優勝有時會成為留學地解鎖條件——ikidane 提到亞洲大賽優勝同某海外留學地有關（「據說」），**不肯定**。
+個別提示文曾經把某項盃賽優勝，同追加某留學地（例如奈及利亞・エヌグ）拉上關係，而且用「據說」語氣；呢個同以特定スポンサー簽約為主嘅整理有出入，唔好合成一條公式。詳見 [贊助商、留學同突破界限](09-sponsors-study-abroad.md)。
 
 ## 結局（單一提示文）
 
@@ -57,3 +57,4 @@ gamer.ikidane.com 寫：有兩個結局，分別係 J 聯賽稱霸，同ヴィ�
 - Sheep 裏技：https://www.sheepplus.com/sakatsuku04/scout/clear.html
 - gamer.ikidane.com 提示：http://gamer.ikidane.com/sakatsuku04-hint.htm
 - atwiki 小技：https://w.atwiki.jp/gamebeat04/pages/119.html
+- 留學解鎖同來源出入：[贊助商、留學同突破界限](09-sponsors-study-abroad.md)
