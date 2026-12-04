@@ -63,7 +63,7 @@ PAGES = [
     {
         "src": "09-sponsors-study-abroad.md",
         "out": "sponsors-study-abroad.html",
-        "nav": "贊助商同留學",
+        "nav": "贊助商、留學同集訓",
         "group": "閱讀",
     },
     {
@@ -486,7 +486,7 @@ def render_page(page: dict, index: int, article: str, title: str, description: s
     <div class="wrap">
       <p>K Mok 嘅非官方球迷攻略。遊戲著作權屬 SEGA／Smilebit（2004）。本站同 SEGA 無隸屬關係，亦唔係官方攻略。</p>
       <p>只限 PlayStation 2《Jリーグ プロサッカークラブをつくろう!'04》（育成足球04／創造球會04，系列通稱サカつく）。唔好同《新創造球會2026》或其他年份撈亂。唔提供 ROM、ISO、盜版下載或破解檔。</p>
-      <p>正文整理：Grok Bot，2026年12月1日（香港時間）。不肯定嘅數字同玩家說法已喺正文標明，請一併睇來源。</p>
+      <p>正文整理：Grok Bot，2026年12月1日（香港時間）；攻略書書目補入於 2026年12月4日。不肯定嘅數字同玩家說法已喺正文標明，請一併睇來源。</p>
       <p><a href="sources.html">主要來源</a> · <a href="credits.html">圖片出處</a> · <a href="https://github.com/ai-k-gh/sakatsuku04-guide">GitHub 倉庫</a></p>
     </div>
   </footer>
