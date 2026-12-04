@@ -169,8 +169,21 @@ def main() -> None:
         "限界突破型",
         "実能力型",
         "平均型",
+        "突破限界",
+        "實際能力",
+        "平均能力",
         "森泉製紙",
         "光明飲料",
+        "大正フィルム",
+        "大正製紙",
+        "ＸＸトラベル",
+        "フェンリルランド",
+        "心力作業屋",
+        "ホテルシンパティコ",
+        "海外集訓地效果一覽",
+        "國內集訓效果",
+        "初期集訓地點一覽",
+        "無把掃描圖放進本站圖片目錄",
         "css/style.css",
         "js/nav.js",
         "唔提供 ROM、ISO",
@@ -193,6 +206,8 @@ def main() -> None:
         fail("index does not link the sponsors chapter")
     if "贊助商、留學同突破界限" not in index:
         fail("index directory is missing the sponsors chapter title")
+    if "集訓表" not in index:
+        fail("index directory does not mention the camp tables")
 
     training = (ROOT / "training.html").read_text(encoding="utf-8")
     transfers = (ROOT / "transfers.html").read_text(encoding="utf-8")
@@ -207,12 +222,12 @@ def main() -> None:
     labels = rail_labels(index)
     try:
         train_at = labels.index("育成")
-        sponsor_at = labels.index("贊助商同留學")
+        sponsor_at = labels.index("贊助商、留學同集訓")
         transfer_at = labels.index("轉會")
     except ValueError:
         fail(f"chapter rail is missing a required label: {labels}")
     if not (train_at < sponsor_at < transfer_at and sponsor_at == train_at + 1 and transfer_at == sponsor_at + 1):
-        fail(f"贊助商同留學 should sit between 育成 and 轉會, got {labels}")
+        fail(f"贊助商、留學同集訓 should sit between 育成 and 轉會, got {labels}")
     for name in PAGES:
         page_labels = rail_labels((ROOT / name).read_text(encoding="utf-8"))
         if page_labels != labels:
@@ -261,8 +276,20 @@ def main() -> None:
         "https://w.atwiki.jp/gamebeat04/pages/18.html",
         "id=\"src-25\"",
         "id=\"src-36\"",
-        "三種留學型",
+        "id=\"src-37\"",
+        "id=\"src-38\"",
+        "id=\"src-39\"",
+        "id=\"src-40\"",
+        "id=\"src-41\"",
+        "id=\"src-42\"",
+        "別冊功效用字",
         "25–36",
+        "37–40、42",
+        "GameWatch!!",
+        "完全攻略別冊",
+        "ADVANCED 大攻略",
+        "新作指南專題",
+        "41 今次未用來寫留學表",
     ):
         if phrase not in sources:
             fail(f"sources.html missing mapping item {phrase}")
@@ -274,6 +301,23 @@ def main() -> None:
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if "sponsors-study-abroad.html" not in readme or "09-sponsors-study-abroad.md" not in readme:
         fail("repo README does not list the sponsors chapter")
+    if "贊助商、留學同集訓" not in readme:
+        fail("repo README does not mention the updated nav label")
+
+    management = (ROOT / "management.html").read_text(encoding="utf-8")
+    if "ADVANCED 大攻略" not in management or "刊頁 050" not in management:
+        fail("management page lost the ADVANCED sponsor warning")
+    training_page = (ROOT / "training.html").read_text(encoding="utf-8")
+    if "別冊同雜誌嘅餐單注意" not in training_page or "刊頁 051" not in training_page:
+        fail("training page lost the booklet practice-menu notes")
+    pitfalls = (ROOT / "pitfalls.html").read_text(encoding="utf-8")
+    if "留學同集訓" not in pitfalls or "突破限界／實際能力／平均能力" not in pitfalls:
+        fail("pitfalls page lost the study-abroad and camp warning")
+    credits_page = (ROOT / "credits.html").read_text(encoding="utf-8")
+    if "無複製到" not in credits_page or "images/" not in credits_page:
+        fail("credits page should say booklet scans were not copied into images/")
+    if list(ROOT.rglob("*.pdf")) or list(ROOT.rglob("*.zip")):
+        fail("PDF or zip must not be published")
 
     print("ok", len(images), "images;", len(PAGES), "pages;", len(source_codes), "code blocks")
 
